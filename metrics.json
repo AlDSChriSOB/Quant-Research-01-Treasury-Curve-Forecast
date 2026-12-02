@@ -1,0 +1,21 @@
+{
+  "observations": 2750,
+  "validation_origins": "2020–2022",
+  "test_origins": "2023–2025",
+  "held_out_nonoverlapping_forecasts": 148,
+  "selected_lambda": 0.01,
+  "validation_ridge_mae_by_alpha": {
+    "0.01": 6.251432761803808,
+    "0.1": 6.263104644645185,
+    "1.0": 6.2948460484444215,
+    "10.0": 6.401747201535252
+  },
+  "ridge_mae_bp": 6.865,
+  "no_change_mae_bp": 6.824,
+  "momentum_mae_bp": 10.514,
+  "ridge_minus_no_change_mae_bp_interval_95": [
+    -0.297,
+    0.37
+  ],
+  "interval_method": "circular block bootstrap; 4 forecasts per block; conditional on fitted predictions"
+}

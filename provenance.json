@@ -1,0 +1,7 @@
+{
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2,DGS5,DGS10,DGS30",
+  "raw_sha256": "bc60e34de00d52c27f7ac2c92490da7c0d5db39ecee63dc3d7de847befe4093b",
+  "archive_start": "2015-01-02",
+  "archive_end": "2025-12-31",
+  "note": "Board of Governors H.15, via FRED; only intersecting complete observations retained."
+}
